@@ -1,4 +1,4 @@
-# DW-DMTermProject
+# Predicting County-Level Election Outcomes from Socioeconomic Data
 
 Census Data API User Guide
 https://www2.census.gov/api-documentation/api-user-guide.pdf
